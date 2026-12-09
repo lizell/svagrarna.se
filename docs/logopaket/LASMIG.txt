@@ -26,10 +26,12 @@ SNABBGUIDE — VILKEN FIL TILL VEM?
    - Header:  huvudlogga/rostorange/svagrarna-huvudlogga-rostorange-mork.svg
    - Favicon: digitalt/favicon.svg, digitalt/favicon-32.png, digitalt/apple-touch-icon.png
    - Delning: digitalt/og-image-1200x630.png
-   - Sidfot:  horisont-maner/svagrarna-horisont-footer-vattenmarke.svg (valfritt)
+   - Sidfot:  horisont-maner/svagrarna-horisont-50pct-ljus.svg (eller -mork.svg)
+              direkt ovanför sidfotens rostorange 3px horisontstreck (50 % synligt)
 
 4. E-post, Word, offerter & sociala medier:
    - Dokument: valfri .png i huvudlogga/ eller med-devis/ (genomskinlig bakgrund)
+   - Offert-/dokumentsidfot: horisont-maner/svagrarna-horisont-50pct-med-streck-ljus.png
    - Instagram / Facebook / WhatsApp / Google: digitalt/profilbild-1024.png
 
 TYPSNITT (Google Fonts, fria under OFL)
