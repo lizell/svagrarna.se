@@ -50,11 +50,16 @@
 
 body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ol, ul { margin: 0; }
 
+/* overflow-x: clip låser sidled utan att göra html eller body till
+   scrollbehållare, så att det sticky sidhuvudet fortsätter att fungera.
+   overscroll-behavior-y stänger av gummibandsstudsen i över- och underkant. */
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 3px + 1rem);
+  overflow-x: clip;
+  overscroll-behavior-y: none;
   background: var(--marin);
 }
 
@@ -62,6 +67,7 @@ body {
   display: flex;
   min-height: 100vh;
   flex-direction: column;
+  overflow-x: clip;
   color: var(--ink);
   background: var(--sand);
   font: 400 1.0625rem/1.65 var(--font-body);
@@ -939,6 +945,19 @@ p { text-wrap: pretty; }
   .chapter--bryggor .photo__frame { --ratio: 16 / 9; }
 }
 
+/* Mobil och surfplatta: text och bild omväxlande i Cinderella-avsnittet.
+   Leveransbilden efter ingressen, felsökningsbilden efter tjänstelistan och
+   länkarna sist. Ordningen i HTML är densamma, bara den visuella ändras. */
+@media (max-width: 899px) {
+  .chapter--cinderella .chapter__body,
+  .chapter--cinderella .chapter__media { display: contents; }
+  .chapter--cinderella .chapter__lead { order: 1; }
+  .chapter--cinderella .photo--leverans { order: 2; margin-top: 2rem; }
+  .chapter--cinderella .spec-list { order: 3; }
+  .chapter--cinderella .chapter__media > .photo:not(.photo--leverans) { order: 4; margin-top: 2rem; }
+  .chapter--cinderella .more-links { order: 5; }
+}
+
 @media (min-width: 900px) {
   /* Bildkolumnen spänner två rader; låt den andra raden ta överskottet så att rubrik och ingress hänger ihop */
   .chapter__grid { align-items: start; grid-template-rows: auto 1fr; }
@@ -1716,4 +1735,10 @@ p { text-wrap: pretty; }
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* Äldre webbläsare utan overflow: clip: dölj sidledsöverskott på body, som då
+   förs över till fönstret och inte blir en egen scrollbehållare. */
+@supports not (overflow: clip) {
+  body { overflow-x: hidden; }
 }
