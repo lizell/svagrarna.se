@@ -62,9 +62,9 @@ class ProductCard extends HTMLElement {
       <article class="product-card${outOfStock ? ' product-card--out-of-stock' : ''}">
         <div class="product-card__media">
           <img class="product-card__image" src="${escapeHtml(product.image)}" alt="${escapeHtml(product.imageAlt || product.title)}" loading="lazy" width="1200" height="900">
-          ${product.badge ? `<span class="product-card__badge">${escapeHtml(product.badge)}</span>` : ''}
         </div>
         <div class="product-card__body">
+          ${product.badge ? `<span class="product-card__badge">${escapeHtml(product.badge)}</span>` : ''}
           <h2 class="product-card__title">${escapeHtml(product.title)}</h2>
           <p class="product-card__description">${escapeHtml(product.description)}</p>
           <div class="product-card__footer">

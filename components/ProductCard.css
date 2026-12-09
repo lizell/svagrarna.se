@@ -29,18 +29,21 @@
   border-color: var(--card-navy);
 }
 
+/* Produktbilderna är fotade mot vitt; hela förpackningen ska synas, med luft runt. */
 .product-card__media {
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  background: var(--card-sand);
+  padding: clamp(1rem, 4%, 1.75rem);
+  background: #fff;
   border-bottom: 1px solid var(--card-rule);
 }
 
 .product-card__image {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 350ms ease;
 }
 
@@ -48,10 +51,10 @@
   transform: scale(1.02);
 }
 
+/* Märket står i textdelen, ovanför namnet, så att det inte täcker bilden. */
 .product-card__badge {
-  position: absolute;
-  top: 1rem;
-  left: 1rem;
+  align-self: flex-start;
+  margin-bottom: 0.75rem;
   padding: 0.3rem 0.6rem;
   color: #fff;
   background: var(--card-navy);
