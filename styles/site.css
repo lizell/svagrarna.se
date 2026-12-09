@@ -52,14 +52,18 @@ body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ol, ul { margin: 0; }
 
 /* overflow-x: clip låser sidled utan att göra html eller body till
    scrollbehållare, så att det sticky sidhuvudet fortsätter att fungera.
-   overscroll-behavior-y stänger av gummibandsstudsen i över- och underkant. */
+
+   Ytan utanför sidan (studsen i över- och underkant, och bandet under
+   Safaris verktygsfält i iOS 26 och senare) får sin färg från html och
+   body, där Safari lägger body överst. Därför har body ingen egen bakgrund:
+   då blir ytan marinblå som sidhuvud och sidfot, och sanden ligger på
+   main och .horizon i stället. */
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 3px + 1rem);
   overflow-x: clip;
-  overscroll-behavior-y: none;
   background: var(--marin);
 }
 
@@ -69,13 +73,12 @@ body {
   flex-direction: column;
   overflow-x: clip;
   color: var(--ink);
-  background: var(--sand);
   font: 400 1.0625rem/1.65 var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-main { flex: 1 0 auto; }
+main { flex: 1 0 auto; background: var(--sand); }
 
 img, svg { display: block; max-width: 100%; height: auto; }
 
