@@ -2,9 +2,47 @@
 
 Webbplatsen är helt statisk och kan publiceras direkt på GitHub Pages. Tillbehörsbutiken använder Stripe Payment Links: webbplatsen visar produkterna, medan Stripe hanterar betalning, kunduppgifter och kvitto.
 
-## Styling
+## Styling och grafisk profil
 
-Gemensamma färger, grundstilar, header, kontaktknapp och footer finns i `styles/site.css`. Sidunika regler ligger kvar i respektive HTML-fil. Produktkortets inkapslade komponentstil finns i `components/ProductCard.css`.
+All stil för sajten finns i `styles/site.css`: färger och typografi enligt grafiska manualen, sidhuvud med meny, startsidans kapitel, undersidor, artiklar och horisont-sidfoten. HTML-filerna har inga egna `<style>`-block. Instrument Serif används sparsamt (öppningens devis, kapitel- och sidrubriker och påståendet under "Så jobbar vi"); allt annat är DM Sans. Varje kapitel och artikel har en skärgårdsaccent i `--accent` som länkar och detaljer följer, och sidhuvudet bär snobbranden i Rostorange. Produktkortets inkapslade komponentstil finns i `components/ProductCard.css`. `scripts/site.js` sköter mobilmenyn, artiklarnas innehållsförteckning och herofilmen.
+
+Grafiska manualen och originalfilerna ligger i `docs/logopaket/`. Sajten använder kopior i `assets/brand/` (logotyp, horisont-sidfot, 4B-Å-märken och OG-bild) samt `favicon.svg`, `favicon-32.png`, `favicon.ico` och `apple-touch-icon.png` i roten. Länka aldrig direkt in i `docs/logopaket/`.
+
+Varje sida slutar med en ljus Sand-sektion följd av `.horizon` och `.site-footer`, så att övre halvan av SVÅGRARNA vilar dikt an mot sidfotens rostorange streck.
+
+## Foton
+
+Originalfotona ligger i `docs/foton/` (namngivna med datum och motiv). Sajten använder beskurna webbversioner i `images/`. Saknas en bild visas i stället en bildplats i varumärkets stil (beskuret 4B-Å över ett horisontstreck) och bildtexten döljs.
+
+Repot är publikt, så ta bort platsdata innan ett foto läggs in här. Mobilbilder bär ofta GPS-position i Exif. Webbversionerna exporteras som JPG i sRGB utan metadata, helst under 400 kB.
+
+| Fil | Format | Storlek | Används |
+|---|---|---|---|
+| `images/hero-dykare.mp4` | 16:9 | 1280 × 720 | Startsidans öppning, film utan ljud (10,2 s, 1,3 MB) |
+| `images/hero-dykare.jpg` | 16:9 | 1280 × 720 | Stillbild till filmen (första bildrutan) |
+| `images/hero.jpg` | 4:5 | 1600 × 2000 | Används inte just nu (tidigare öppningsbild) |
+| `images/cinderella-leverans.jpg` | 4:5 | 1200 × 1500 | Startsidan, Cinderella |
+| `images/dyk.jpg` | 3:2 | 1800 × 1200 | Startsidan, Dykuppdrag |
+| `images/brygga.jpg` | 16:9 | 2200 × 1237 | Startsidan, Bryggor & bojar (beskärs till 4:3 i mobil) |
+| `images/svagrarna-overlevnadsdrakter.jpg` | 4:5 | 1200 × 1500 | Om oss |
+| `images/cinderella-felsokning.jpg` | 4:3 | 1600 × 1200 | Startsidan, Cinderella, och artikeln om skötsel av Cinderella |
+| `images/pram-dykutrustning.jpg` | 3:2 | 1600 × 1067 | Artikeln om bojar och bryggor |
+| `images/dykutrustning-brygga.jpg` | 3:2 | 1600 × 1067 | Artikeln om bojar och bryggor |
+| `images/og-dykinspektion.jpg` | 1200 × 630 | 1200 × 630 | Delningsbild för artikeln om bojar och bryggor |
+
+Bildtexterna står direkt i HTML-filerna under respektive `<figure>`. Skriv plats och vad som gjordes, kort och rakt.
+
+### Film
+
+Mobilfilmer bär GPS-position, datum och telefonmodell i metadata. Herofilmen är kodad utan ljud och utan metadata, och originalet ligger inte i repot. Så gjordes den:
+
+```sh
+ffmpeg -i IMG_3086.MOV -t 10.2 -map 0:v:0 -an -sn -dn -map_metadata -1 -map_metadata:s:v -1 -map_chapters -1 \
+  -vf "scale=1280:-2,format=yuv420p" -c:v libx264 -profile:v high -preset slow -crf 26 \
+  -movflags +faststart -fflags +bitexact -flags:v +bitexact images/hero-dykare.mp4
+```
+
+Devisen ligger ovanpå filmen, i himlen uppe till höger, i alla bredder. I mobil räcker himlen inte hela vägen, så en tona i himlens färg bakom devisen håller kontrasten över 3:1 även där trädtopparna går in under den. Byts filmen måste den ytan mätas om (se kommentaren vid heron i `styles/site.css`). Filmen spelas en gång och stannar på sista bilden. Den startar inte för besökare som valt reducerad rörelse eller sparar data, och knappen i hörnet pausar och startar den.
 
 ## Lägg till en produkt
 

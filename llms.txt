@@ -1,19 +1,28 @@
 # Svågrarna AB
-> Dykuppdrag, bryggor, bojar, båtmotorservice, kaptenstjänster, transportpråm och Cinderella förbränningstoaletter i Nynäshamns skärgård.
+> Rätt gjort. Där du är. Återförsäljare och certifierad servicetekniker för Cinderella förbränningstoaletter, dykuppdrag och undervattensarbeten samt bryggor och bojar i Nynäshamns skärgård, södra Stockholms skärgård och kustnära stugområden. Vi svarar. Vi kommer ut. Vi gör det rätt.
+
+Svågrarna AB (org.nr 559579-8058) drivs av svågrarna Christian Lizell och Niklas Andersson, uppvuxna i skärgården och båda med Fartygsbefäl Klass 8. Företaget utgår från Degerholmens brygga i Nynäshamn. Vi åker ut till öar, bryggor och stugor, även utan vägförbindelse, och har egen transportpråm.
 
 ## Viktiga sidor
-- [Startsida](https://svagrarna.se/): Tjänster, kontaktuppgifter, serviceområde och företagets erbjudande.
-- [Välj rätt material för infästning av bojar och bryggor](https://svagrarna.se/artiklar/valj-ratt-material-bojar-bryggor/): Guide till kätting, lina, infästningar, slitage och dykinspektion.
-- [Så sköter du din Cinderella förbränningstoalett](https://svagrarna.se/artiklar/cinderella-skotsel-och-service/): Guide till asktömning, katalysatorsköljning, modellval, installation och service.
+- [Startsida](https://svagrarna.se/): Tjänster, arbetssätt, om oss, vanliga frågor och kontaktuppgifter.
+- [Tillbehör till Cinderella](https://svagrarna.se/pages/reservdelar.html): Originaltillbehör och förbrukning. Betalning via Stripe, endast avhämtning på Degerholmens brygga.
+- [Så sköter du din Cinderella förbränningstoalett](https://svagrarna.se/artiklar/cinderella-skotsel-och-service/): Asktömning, katalysatorsköljning, modellval, installation och service.
+- [Välj rätt material för bojar och bryggor](https://svagrarna.se/artiklar/valj-ratt-material-bojar-bryggor/): Kätting eller lina, slitage, Östersjöns förhållanden och dykinspektion.
 
-## Tjänster
-- Dykuppdrag och dykinspektioner
-- Bryggor, bojar, förankring och förtöjning
-- Försäljning, installation och service av Cinderella förbränningstoaletter
-- Båtmotorservice, felsökning och reparation
-- Kaptenstjänster och transportpråm
+## Huvudtjänster
+1. Cinderella förbränningstoaletter: försäljning, nyinstallation, årlig service, felsökning och reparation (återförsäljare och certifierad servicetekniker, el-modellerna och gasolmodellen Freedom).
+2. Dykuppdrag och undervattensarbeten: dykinspektion, förankringar, bojkätting, bottenarbeten, reparation och montering under ytan.
+3. Bryggor och bojar: reparation, översyn och säkra förtöjningar dimensionerade för is, storm och saltvatten. Vi bygger inte nya bryggor.
+
+## Fler tjänster
+- Båt och motor: service, felsökning och reparation av utombordare och inombordare.
+- Transportpråm: lätt pråm med 900 kg lastkapacitet och utombordare, med eller utan förare.
+- Kaptenstjänster: Fartygsbefäl Klass 8 för kortare och längre uppdrag.
+- Reparation, felsökning och skärgårdsinstallationer: mekanik och konstruktion.
 
 ## Kontakt
+- WhatsApp (snabbast, svar oftast inom någon timme, skicka gärna en bild): https://wa.me/46852513315
+- Telefon: 08-525 133 15 (+46 8 525 133 15)
 - E-post: info@svagrarna.se
-- Telefon: +46 8 525 133 15
-- Område: Nynäshamns skärgård och södra Stockholms skärgård
+- Adress: Degerholmens brygga, 149 92 Nynäshamn (ring innan du kommer förbi)
+- Område: Nynäshamns skärgård, södra Stockholms skärgård och kustnära stugområden

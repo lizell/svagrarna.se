@@ -2,14 +2,18 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Praktisk guide till skötsel och service av Cinderella förbränningstoaletter. Asktömning, katalysatorsköljning, val av modell, installation och vanliga problem.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
   <title>Så sköter du din Cinderella förbränningstoalett | Svågrarna AB</title>
-
+  <meta name="description" content="Praktisk guide till skötsel och service av Cinderella förbränningstoaletter. Asktömning, katalysatorsköljning, val av modell, installation och vanliga problem.">
   <link rel="canonical" href="https://svagrarna.se/artiklar/cinderella-skotsel-och-service/">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1A2634">
 
-  <!-- Open Graph -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <meta property="og:type" content="article">
   <meta property="og:title" content="Så sköter du din Cinderella förbränningstoalett">
   <meta property="og:description" content="Praktiska råd för asktömning, katalysatorsköljning, val av modell och vanliga problem med Cinderella förbränningstoaletter.">
@@ -17,17 +21,17 @@
   <meta property="og:site_name" content="Svågrarna AB">
   <meta property="og:locale" content="sv_SE">
   <meta property="og:image" content="https://svagrarna.se/artiklar/cinderella-skotsel-och-service/cinderella-utbildning.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="Svågrarna framför Cinderella-modellerna Comfort, Premium och Freedom">
   <meta property="article:published_time" content="2026-05-12">
   <meta property="article:modified_time" content="2026-05-12">
   <meta property="article:author" content="Christian Lizell">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Så sköter du din Cinderella förbränningstoalett">
   <meta name="twitter:description" content="Praktiska råd för asktömning, katalysatorsköljning, val av modell och vanliga problem.">
   <meta name="twitter:image" content="https://svagrarna.se/artiklar/cinderella-skotsel-och-service/cinderella-utbildning.jpg">
 
-  <!-- JSON-LD: Article -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,12 +42,17 @@
     "author": {
       "@type": "Person",
       "name": "Christian Lizell",
-      "url": "https://svagrarna.se"
+      "url": "https://svagrarna.se/"
     },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://svagrarna.se/#business",
       "name": "Svågrarna AB",
-      "url": "https://svagrarna.se"
+      "url": "https://svagrarna.se/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://svagrarna.se/assets/brand/svagrarna-huvudlogga-rostorange-ljus.png"
+      }
     },
     "datePublished": "2026-05-12",
     "dateModified": "2026-05-12",
@@ -55,8 +64,6 @@
     "inLanguage": "sv-SE"
   }
   </script>
-
-  <!-- JSON-LD: BreadcrumbList -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -80,613 +87,387 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles/site.css">
-
-  <style>
-    /* ARTICLE HERO */
-    .article-hero {
-      background: var(--navy);
-      color: var(--white);
-      padding: 2rem 1rem 3rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .article-hero::before {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 80% 60% at 70% 20%, rgba(212,98,26,0.10) 0%, transparent 70%),
-        radial-gradient(ellipse 50% 80% at 20% 80%, rgba(26,38,52,0.6) 0%, transparent 60%);
-      pointer-events: none;
-    }
-    .article-hero-inner {
-      position: relative; z-index: 1;
-      max-width: 720px; margin: 0 auto;
-    }
-    .breadcrumb {
-      font-size: 0.8rem;
-      color: rgba(255,255,255,0.4);
-      margin-bottom: 2rem;
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-      flex-wrap: wrap;
-    }
-    .breadcrumb a { color: rgba(255,255,255,0.55); transition: color 0.2s; }
-    .breadcrumb a:hover { color: var(--white); }
-    .breadcrumb-sep { color: rgba(255,255,255,0.25); font-size: 0.7rem; user-select: none; }
-    .breadcrumb-current { color: rgba(255,255,255,0.7); }
-
-    .article-category {
-      font-size: 0.7rem; font-weight: 700;
-      letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--rust-light);
-      margin-bottom: 0.75rem;
-    }
-    .article-hero h1 {
-      font-family: var(--font-display);
-      font-weight: 400;
-      font-size: clamp(1.8rem, 5vw, 2.8rem);
-      line-height: 1.15;
-      margin-bottom: 1.25rem;
-    }
-    .article-meta { font-size: 0.85rem; color: rgba(255,255,255,0.45); }
-    .article-meta strong { color: rgba(255,255,255,0.8); }
-
-    /* ARTICLE BODY */
-    .article-body {
-      max-width: 720px;
-      margin: -1.5rem auto 0;
-      padding: 2.5rem 1.5rem 3rem;
-      background: var(--white);
-      position: relative;
-      z-index: 2;
-      border-radius: 6px 6px 0 0;
-      box-shadow: 0 -4px 24px rgba(0,0,0,0.06);
-    }
-    .article-body p {
-      color: var(--text-body);
-      line-height: 1.85;
-      margin-bottom: 1.25rem;
-      font-size: 0.95rem;
-    }
-    .article-body p.lead {
-      font-size: 1rem;
-      color: var(--text);
-      line-height: 1.85;
-      margin-bottom: 1.5rem;
-      font-weight: 500;
-    }
-    .article-body h2 {
-      font-family: var(--font-body);
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--text);
-      margin: 2.25rem 0 0.6rem;
-      line-height: 1.3;
-    }
-    .article-body h2:first-of-type { margin-top: 1.75rem; }
-    .article-body h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 0.5rem;
-    }
-    .article-body ul {
-      color: var(--text-body);
-      margin: 0 0 1.25rem 1.25rem;
-      line-height: 1.85;
-      font-size: 0.95rem;
-    }
-    .article-body li { margin-bottom: 0.2rem; }
-
-    /* FIGURE */
-    .article-figure {
-      margin: 0 0 2rem;
-      border-radius: 6px;
-      overflow: hidden;
-      background: var(--sand);
-    }
-    .article-figure img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .article-figure figcaption {
-      font-size: 0.8rem;
-      color: var(--text-light);
-      padding: 0.75rem 1rem 0.85rem;
-      line-height: 1.5;
-      font-style: italic;
-    }
-
-    /* COMPARISON GRID */
-    .compare-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-      margin: 1.5rem 0 2rem;
-    }
-    @media (min-width: 600px) {
-      .compare-grid { grid-template-columns: 1fr 1fr; }
-    }
-    .compare-card {
-      background: var(--sand);
-      padding: 1.25rem 1.5rem;
-      border-left: 3px solid var(--rust);
-      border-radius: 4px;
-    }
-    .compare-card h3 { margin-bottom: 0.6rem; }
-    .compare-card ul { margin-left: 1rem; margin-bottom: 0; }
-
-    /* TIP CALLOUT */
-    .tip-box {
-      background: var(--sand);
-      border-left: 3px solid var(--rust);
-      padding: 1rem 1.25rem;
-      margin: 1.5rem 0;
-      border-radius: 4px;
-    }
-    .tip-box h3 {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--rust);
-      margin-bottom: 0.4rem;
-    }
-    .tip-box p {
-      margin: 0;
-      font-size: 0.9rem;
-    }
-
-    /* SUMMARY BOX */
-    .summary-box {
-      background: var(--navy);
-      color: var(--white);
-      padding: 1.75rem 2rem;
-      margin: 2rem 0;
-      border-radius: 6px;
-      position: relative;
-    }
-    .summary-box::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; bottom: 0;
-      width: 4px;
-      background: var(--rust);
-      border-radius: 6px 0 0 6px;
-    }
-    .summary-box h2 {
-      margin: 0 0 0.6rem;
-      padding-top: 0;
-      color: var(--white);
-      font-size: 1.35rem;
-    }
-    .summary-box p { color: rgba(255,255,255,0.8); font-size: 0.95rem; }
-    .summary-box p:last-child { margin-bottom: 0; }
-
-    /* CTA */
-    .article-cta {
-      background: var(--navy);
-      color: var(--white);
-      padding: 2.5rem 2rem;
-      text-align: center;
-      border-radius: 6px;
-      margin: 3rem 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .article-cta::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: var(--rust);
-    }
-    .article-cta h2 {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 400;
-      margin-bottom: 0.5rem;
-      color: var(--white);
-    }
-    .article-cta p { margin-bottom: 1.5rem; color: rgba(255,255,255,0.7); }
-    .article-cta .cta-btn {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: var(--rust); color: var(--white);
-      font-weight: 700; font-size: 1rem;
-      padding: 0.85rem 1.5rem;
-      border-radius: 6px;
-      transition: background 0.2s, transform 0.15s;
-    }
-    .article-cta .cta-btn:hover { background: var(--rust-dark); }
-    .article-cta .cta-btn:active { transform: scale(0.97); }
-    .article-cta .cta-btn svg { width: 20px; height: 20px; }
-
-    /* FAQ */
-    .faq-section {
-      margin-top: 3rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--sand-dark);
-    }
-    .faq-section > h2 { margin-top: 0; }
-    .faq-item {
-      border-bottom: 1px solid var(--sand-dark);
-      padding: 1.15rem 0;
-    }
-    .faq-item:last-child { border-bottom: none; }
-    .faq-item dt {
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 0.35rem;
-      font-size: 0.95rem;
-      line-height: 1.4;
-    }
-    .faq-item dd {
-      color: var(--text-body);
-      line-height: 1.7;
-      font-size: 0.9rem;
-    }
-
-    /* AUTHOR */
-    .author-box {
-      display: flex;
-      align-items: flex-start;
-      gap: 1.25rem;
-      border-top: 1px solid var(--sand-dark);
-      padding-top: 2rem;
-      margin-top: 2.5rem;
-    }
-    .author-avatar {
-      width: 52px; height: 52px;
-      border-radius: 50%;
-      background: var(--navy);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--rust-light);
-      font-weight: 700; font-size: 1rem;
-      flex-shrink: 0;
-    }
-    .author-label {
-      font-size: 0.65rem; font-weight: 700;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--slate); margin-bottom: 0.1rem;
-    }
-    .author-name {
-      font-weight: 700;
-      font-size: 1.05rem;
-      margin-bottom: 0.3rem;
-      color: var(--text);
-    }
-    .author-bio {
-      font-size: 0.85rem;
-      color: var(--text-body);
-      line-height: 1.65;
-    }
-
-    /* RESPONSIVE */
-    @media (min-width: 768px) {
-      .article-hero { padding: 2.5rem 2rem 3.5rem; }
-      .article-body { padding: 3rem 2.5rem 3.5rem; margin-top: -2rem; }
-      .summary-box { padding: 2rem 2.5rem; }
-      .article-cta { padding: 3rem 2.5rem; }
-    }
-  </style>
+  <script src="/scripts/site.js" defer></script>
 </head>
-<body class="page-sand">
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
 
-  <!-- Header -->
   <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="header-brand" aria-label="Svågrarna AB, startsida">
-        <img src="/sv%C3%A5grarna.svg" alt="" class="header-logo">
-        <span class="header-wordmark">SVÅGRARNA</span>
+    <div class="wrap site-header__inner">
+      <a class="brand" href="/">
+        <img src="/assets/brand/svagrarna-huvudlogga-rostorange-mork.svg" alt="Svågrarna AB, startsidan" width="1160" height="234">
       </a>
-      <div class="header-actions">
-        <a href="/#kontakt" class="btn-call" aria-label="Kontakta oss">
-          <span class="btn-label-short">Kontakt</span>
-          <span class="btn-label-long">Kontakta oss</span>
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Article hero -->
-  <header class="article-hero">
-    <div class="article-hero-inner">
-      <nav class="breadcrumb" aria-label="Brödsmulor">
-        <a href="/">Startsida</a>
-        <span class="breadcrumb-sep" aria-hidden="true">/</span>
-        <span class="breadcrumb-current">Så sköter du din Cinderella förbränningstoalett</span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Meny</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Huvudmeny">
+        <ul class="site-nav__list">
+          <li><a href="/#cinderella">Cinderella</a></li>
+          <li><a href="/#dyk">Dyk &amp; bryggor</a></li>
+          <li><a href="/#fler-tjanster">Fler tjänster</a></li>
+          <li><a href="/#om-oss">Om oss</a></li>
+          <li><a href="/pages/reservdelar.html">Tillbehör</a></li>
+        </ul>
+        <div class="site-nav__contact">
+          <a class="btn btn--rust" href="https://wa.me/46852513315" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+            Skriv på WhatsApp
+          </a>
+          <a href="tel:+46852513315"><span>Ring</span>08-525 133 15</a>
+          <a href="mailto:info@svagrarna.se"><span>Mejl</span>info@svagrarna.se</a>
+        </div>
       </nav>
-      <div class="article-category">Cinderella &amp; Förbränningstoaletter</div>
-      <h1>Så sköter du din Cinderella förbränningstoalett</h1>
-      <div class="article-meta">
-        Av <strong>Christian Lizell</strong> &middot;
-        <time datetime="2026-05-12">12 maj 2026</time>
+      <div class="site-header__actions">
+        <a class="btn btn--rust site-header__cta" href="/#kontakt">Kontakt</a>
       </div>
     </div>
   </header>
 
-  <!-- Article body -->
-  <main class="article-body">
-    <article>
-
-      <p class="lead">
-        En Cinderella förbränningstoalett är en av de smidigaste lösningarna för stugor, fritidshus,
-        husbilar och båtar utan vatten och avlopp. Men den vill bli skött. Med regelbunden
-        asktömning och en katalysatorsköljning om året håller den i många år utan strul.
-      </p>
-
-      <figure class="article-figure">
-        <img src="cinderella-utbildning.jpg" alt="Svågrarna framför tre olika Cinderella förbränningstoaletter: Comfort, Premium och Freedom." loading="lazy" width="1600" height="1200">
-        <figcaption>Comfort, Premium och gasolmodellen Freedom i Cinderellas showroom. Vi är återförsäljare och certifierade servicetekniker för el-modellerna och Freedom.</figcaption>
-      </figure>
-
-      <p>
-        Har du redan en Cinderella, eller funderar du på att skaffa en? Vi går igenom val av modell,
-        vad som är viktigt vid installationen och de rutiner som avgör om toaletten blir en
-        bekymmersfri del av stugan eller en återkommande huvudvärk.
-      </p>
-
-      <h2 id="vad-ar-en-forbranningstoalett">Vad är en förbränningstoalett?</h2>
-      <p>
-        En förbränningstoalett bränner upp det som hamnar i den. Kvar blir bara aska, ungefär en
-        kopp per person och månad. För att den ska fungera behövs el (eller gasol) och en skorsten
-        ut. Inget vatten, inget avlopp. Det gör den till en av få lösningar för stugor, fritidshus,
-        husbilar och båtar som inte är anslutna till kommunalt VA.
-      </p>
-      <p>
-        Jämfört med utedass blir skillnaden påtaglig. Ingen latrinhantering, ingen lukt, inga
-        fulla tunnor att släpa iväg och tömma. Med några enkla rutiner är det ungefär lika
-        smidigt som hemma.
-      </p>
-
-      <h2 id="installation-ar-a-och-o">Installationen avgör nästan allt</h2>
-      <p>
-        Det viktigaste man bör veta innan man köper en Cinderella är att installationen avgör
-        nästan allt. Runt 90 procent av alla problem som dyker upp ute hos kunder går att spåra
-        till installationen, och oftast handlar det om ventilation eller skorstensdragning.
-      </p>
-      <p>De vanligaste fallgroparna:</p>
-      <ul>
-        <li>För lite tilluft till rummet där toaletten står</li>
-        <li>För långa horisontella sträckor eller fel typ av böjar i skorstenen</li>
-        <li>Skorsten som inte avslutas tillräckligt högt över taket</li>
-        <li>Andra fläktar i samma rum som stör luftbalansen</li>
-      </ul>
-      <p>
-        Garantin täcker inte fel som beror på felinstallation, så det är värt att lägga lite extra
-        krut här. Är du händig och följer manualen ordentligt går det utmärkt att installera själv.
-        Vill du ha en kontroll av ventilation och skorsten innan du drar igång hjälper vi gärna
-        till med det.
-      </p>
-
-      <h2 id="forebyggande-underhall">De rutiner som faktiskt håller den vid liv</h2>
-      <p>
-        En Cinderella är inte underhållsfri, men den är inte heller krånglig. De flesta dyra
-        reparationer går att undvika om man gör rätt saker med jämna mellanrum.
-      </p>
-
-      <h3>Töm askan en gång i veckan</h3>
-      <p>
-        Töm askan en gång i veckan, oavsett om du använt toaletten mycket eller lite. Vänta inte
-        på att tömningslarmet ska komma. Och dra aldrig ur strömsladden under tömningen, då
-        nollställs inte räknaren och toaletten tror fortfarande att asklådan är full.
-      </p>
-
-      <h3>Skölj katalysatorn en gång om året</h3>
-      <p>
-        Det här är den enskilt viktigaste underhållsåtgärden. En gång per år, eller efter ungefär
-        500 påsar, ska katalysatorn sköljas med minst <strong>15 liter hett vatten</strong>.
-        Vattnet löser upp urinkristaller som annars sätter igen katalysatorn och börjar lukta.
-        Första gången låter det omständligt, men när du gjort det en gång tar det bara några
-        minuter.
-      </p>
-
-      <div class="tip-box">
-        <h3>Litet tips som gör stor skillnad</h3>
-        <p>
-          Lägg alltid lite toapapper i botten av påsen innan användning. Det dämpar stänk som
-          annars fräter på temperatursensorn över tid. Och kör en förbränningscykel per påse. Att
-          samla flera kiss innan man trycker på knappen är vänligt menat mot elräkningen, men det
-          sliter rejält på toaletten.
-        </p>
-      </div>
-
-      <h2 id="modellerna-i-korthet">Modellerna i korthet</h2>
-      <p>
-        Cinderella har flera modeller och valet beror lite på dina förutsättningar. Har du el i
-        stugan står du mellan Comfort, Classic och Premium. Saknas elnät finns gasolmodellen
-        Freedom.
-      </p>
-      <div class="compare-grid">
-        <div class="compare-card">
-          <h3>Comfort (el)</h3>
-          <ul>
-            <li>Slutet system, tar luft utifrån</li>
-            <li>Mindre känslig vid installation</li>
-            <li>Driftsäker och beprövad</li>
-            <li>Lägre reservdelskostnader</li>
-          </ul>
+  <main id="innehall">
+    <article class="article article--cinderella">
+      <header class="page-head">
+        <div class="wrap">
+          <nav class="breadcrumb" aria-label="Brödsmulor">
+            <ol>
+              <li><a href="/">Startsida</a></li>
+              <li><a href="/#cinderella">Cinderella</a></li>
+              <li><span aria-current="page">Skötselguide</span></li>
+            </ol>
+          </nav>
+          <h1 class="page-title">Så sköter du din Cinderella förbränningstoalett</h1>
+          <p class="byline"><span>Av <strong>Christian Lizell</strong></span><time datetime="2026-05-12">12 maj 2026</time></p>
         </div>
-        <div class="compare-card">
-          <h3>Classic (el)</h3>
-          <ul>
-            <li>Öppet system, tar luft från rummet</li>
-            <li>Kräver dedikerad ventilation</li>
-            <li>Enklare installation i vissa lägen</li>
-          </ul>
-        </div>
-        <div class="compare-card">
-          <h3>Premium (el)</h3>
-          <ul>
-            <li>Soft close på locket</li>
-            <li>Tydlig display för val och service</li>
-            <li>Teflonbelagd skål så engångspåsen inte fastnar</li>
-            <li>Snyggare och mer premiumkänsla</li>
-          </ul>
-        </div>
-        <div class="compare-card">
-          <h3>Freedom (gasol)</h3>
-          <ul>
-            <li>Oberoende av elnät</li>
-            <li>Passar off-grid, husbil och båt</li>
-            <li>Drivs på propan med 30 mbar regulator</li>
-            <li>Service varje eller vartannat år</li>
-          </ul>
-        </div>
-      </div>
-      <p>
-        För en vanlig stuga med el rekommenderar vi oftast Comfort. Den är robust, lätt att
-        felsöka och har lägst ägandekostnad i längden om man räknar in både reservdelar och
-        service, inte bara inköpspriset.
-      </p>
+      </header>
 
-      <h2 id="tillbehor">Tillbehör värda att titta på</h2>
-      <p>
-        Några av tillbehören är lätta att förbise men gör stor skillnad i vardagen.
-      </p>
-      <ul>
-        <li><strong>Cinderella Urinal.</strong> Avlastar förbränningstoaletten kraftigt, minskar
-          antalet cykler och drar ner el- eller gasolförbrukningen. Klokt val för familjer.</li>
-        <li><strong>Extra askinsats.</strong> Med en extra insats kan du byta till en ren medan
-          den andra svalnar eller diskas. Billigt och gör vardagen smidigare.</li>
-        <li><strong>Värmesits i frigolit.</strong> Litet tillbehör som höjer komforten rejält
-          under kalla månader. Tacksamt en frostig morgon.</li>
-        <li><strong>Biobox för gråvatten.</strong> För dig som också vill ta hand om bad-, disk-
-          och tvättvattnet. Kräver kommunalt tillstånd men är ett bra komplement om man vill ha
-          en helhetslösning.</li>
-      </ul>
+      <div class="wrap article__layout">
+        <aside class="article__aside">
+          <details class="toc">
+            <summary>I den här guiden</summary>
+            <ol>
+              <li><a href="#vad-ar-en-forbranningstoalett">Vad är en förbränningstoalett?</a></li>
+              <li><a href="#installation-ar-a-och-o">Installationen avgör nästan allt</a></li>
+              <li><a href="#forebyggande-underhall">Rutinerna som håller den vid liv</a></li>
+              <li><a href="#modellerna-i-korthet">Modellerna i korthet</a></li>
+              <li><a href="#tillbehor">Tillbehör värda att titta på</a></li>
+              <li><a href="#service-nar-och-hur-ofta">Service: när och hur ofta?</a></li>
+              <li><a href="#varfor-auktoriserad-service">Varför certifierad service?</a></li>
+              <li><a href="#faq">Vanliga frågor</a></li>
+            </ol>
+          </details>
+        </aside>
 
-      <h2 id="service-nar-och-hur-ofta">Service: när och hur ofta?</h2>
-      <p>
-        Med rätt skötsel hemma räcker det långt. Men vissa saker behöver göras av en
-        servicetekniker. Vår grova rekommendation:
-      </p>
-      <ul>
-        <li><strong>El-modeller.</strong> Katalysatorsköljningen kan du sköta själv en gång om
-          året. Vill du hellre slippa, eller passa på att få toaletten översedd samtidigt, fixar
-          vi det åt dig. Då passar vi också på att kolla tempsensor, microbrytare, ventilation
-          och skorsten.</li>
-        <li><strong>Freedom (gasol).</strong> Service varje eller vartannat år, ungefär som en
-          bilservice. Tändstift, tändkabel och brännare byts som en enhet för att slippa backjobb.</li>
-        <li><strong>Akut service.</strong> Boka när du ser felkoder, känner ovanlig lukt, hör
-          oljud eller om något inte fungerar som det ska.</li>
-      </ul>
-
-      <h2 id="varfor-auktoriserad-service">Varför certifierad service?</h2>
-      <p>
-        En förbränningstoalett är på pappret en relativt enkel maskin, men det är ändå en
-        värmegenererande apparat med el eller gasol, ventilation och elektronik. Att låta en
-        certifierad servicetekniker göra jobbet ger några konkreta fördelar:
-      </p>
-      <ul>
-        <li>Garanti och reservdelsgaranti gäller</li>
-        <li>Originaldelar med ettårsgaranti på det vi monterar</li>
-        <li>Tillgång till support och teknisk dokumentation från tillverkaren</li>
-        <li>Mätinstrument och rutiner för att hitta även lurigare fel</li>
-        <li>Erfarenhet av vad som brukar gå sönder och vad som behöver bytas</li>
-      </ul>
-
-      <!-- Summary -->
-      <div class="summary-box">
-        <h2>Sammanfattning</h2>
-        <p>
-          En Cinderella är en smidig lösning för stugor och platser utan VA, men den vill bli
-          skött. Det viktigaste är att installationen blir rätt från start, att askan töms en
-          gång i veckan, och att katalysatorn sköljs med 15 liter hett vatten en gång om året.
-        </p>
-        <p>
-          Gör du det håller toaletten i många år. När det väl är dags för service, felsökning
-          eller reservdelsbyte finns vi i Nynäshamn som återförsäljare och certifierade
-          servicetekniker, med originaldelar och rutiner direkt från tillverkaren.
-        </p>
-        <p>
-          Behöver du även kontrollera boj, brygga eller förankring vid stugan? Läs vår guide om
-          <a href="/artiklar/valj-ratt-material-bojar-bryggor/">materialval för bojar och bryggor</a>.
-        </p>
-      </div>
-
-      <!-- CTA -->
-      <div class="article-cta">
-        <h2>Funderar du på en Cinderella, eller behöver service?</h2>
-        <p>Vi är återförsäljare och certifierad servicetekniker i Nynäshamns skärgård. Hör av dig så hjälper vi dig.</p>
-        <a href="/#kontakt" class="cta-btn">
-          Kontakta oss
-        </a>
-      </div>
-
-      <!-- FAQ -->
-      <section class="faq-section" aria-labelledby="faq">
-        <h2 id="faq">Vanliga frågor</h2>
-        <dl>
-          <div class="faq-item">
-            <dt>Hur ofta ska jag tömma askan på min Cinderella?</dt>
-            <dd>Töm askan en gång i veckan, även om du använt toaletten lite. Vänta inte på tömningslarmet. Och dra aldrig ur strömsladden under tömningen, för då nollställs inte räknaren.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Måste katalysatorn sköljas och hur ofta?</dt>
-            <dd>Ja, en gång om året (eller efter cirka 500 påsar). Skölj med minst 15 liter hett vatten. Det löser upp urinkristaller och är den enskilt viktigaste åtgärden för att slippa lukt och driftstörningar.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Vad är skillnaden mellan Comfort, Classic och Premium?</dt>
-            <dd>Comfort är ett slutet system som tar förbränningsluften utifrån och är mindre installationskänslig. Classic är ett öppet system som tar luft från rummet och kräver dedikerad ventilation. Premium är Comforts snyggare storasyster med soft close på locket, tydlig display för val och service, och teflonbelagd skål så engångspåsen inte fastnar.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Behöver en förbränningstoalett vatten eller avlopp?</dt>
-            <dd>Nej. Cinderella behöver bara el (eller gasol om du har Freedom) och en skorsten ut. Slutprodukten är steril aska, ungefär en kopp per person och månad.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Hur ofta behöver en Cinderella service?</dt>
-            <dd>El-modeller klarar sig långt på regelbunden hemmaskötsel, men en årlig översyn med katalysatorsköljning är en bra rutin. Freedom (gasol) bör servas varje eller vartannat år, ungefär som en bil.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Luktar det från en Cinderella förbränningstoalett?</dt>
-            <dd>Vid rätt installation och underhåll är lukten minimal. Dålig lukt är nästan alltid ett tecken på att katalysatorn behöver sköljas, att asklådan inte töms i tid eller att det är något fel på ventilationen.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Varför är installationen så viktig?</dt>
-            <dd>Cirka 90 procent av alla driftstörningar beror på felaktig installation, oftast ventilation. Garantin täcker inte fel som uppstår av felinstallation, så det lönar sig att följa manualen ordentligt eller låta en certifierad servicepartner installera.</dd>
-          </div>
-          <div class="faq-item">
-            <dt>Vilken modell passar bäst för stugan?</dt>
-            <dd>För de flesta stugor med el rekommenderar vi Comfort. Den är driftsäker, har lägre reservdelskostnad och är tåligare för enklare installationer. För platser utan elnät finns gasolmodellen Freedom. Vi hjälper gärna till med valet utifrån just ditt läge.</dd>
-          </div>
-        </dl>
-      </section>
-
-      <!-- Author -->
-      <div class="author-box">
-        <div class="author-avatar">CL</div>
-        <div>
-          <div class="author-label">Författare</div>
-          <div class="author-name">Christian Lizell</div>
-          <p class="author-bio">
-            Christian är en av svågrarna bakom Svågrarna AB och har behörighet som Fartygsbefäl
-            Klass 8. Han och hans svåger är båda certifierade servicetekniker och återförsäljare
-            för Cinderella i Nynäshamns skärgård.
+        <div class="article__body prose">
+          <p class="lead">
+            En Cinderella förbränningstoalett är en av de smidigaste lösningarna för stugor, fritidshus,
+            husbilar och båtar utan vatten och avlopp. Men den vill bli skött. Med regelbunden
+            asktömning och en katalysatorsköljning om året håller den i många år utan strul.
           </p>
+
+          <figure class="photo">
+            <div class="photo__frame">
+              <img src="cinderella-utbildning.jpg" alt="Svågrarna framför tre olika Cinderella förbränningstoaletter: Comfort, Premium och Freedom." width="1600" height="1200" onerror="this.remove()">
+            </div>
+            <figcaption><strong>Cinderellas showroom.</strong> Comfort, Premium och gasolmodellen Freedom. Vi är återförsäljare och certifierade servicetekniker för el-modellerna och Freedom.</figcaption>
+          </figure>
+
+          <p>
+            Har du redan en Cinderella, eller funderar du på att skaffa en? Vi går igenom val av modell,
+            vad som är viktigt vid installationen och de rutiner som avgör om toaletten blir en
+            bekymmersfri del av stugan eller en återkommande huvudvärk.
+          </p>
+
+          <h2 id="vad-ar-en-forbranningstoalett">Vad är en förbränningstoalett?</h2>
+          <p>
+            En förbränningstoalett bränner upp det som hamnar i den. Kvar blir bara aska, ungefär en
+            kopp per person och månad. För att den ska fungera behövs el (eller gasol) och en skorsten
+            ut. Inget vatten, inget avlopp. Det gör den till en av få lösningar för stugor, fritidshus,
+            husbilar och båtar som inte är anslutna till kommunalt VA.
+          </p>
+          <p>
+            Jämfört med utedass blir skillnaden påtaglig. Ingen latrinhantering, ingen lukt, inga
+            fulla tunnor att släpa iväg och tömma. Med några enkla rutiner är det ungefär lika
+            smidigt som hemma.
+          </p>
+
+          <h2 id="installation-ar-a-och-o">Installationen avgör nästan allt</h2>
+          <p>
+            Det viktigaste man bör veta innan man köper en Cinderella är att installationen avgör
+            nästan allt. Runt 90 procent av alla problem som dyker upp ute hos kunder går att spåra
+            till installationen, och oftast handlar det om ventilation eller skorstensdragning.
+          </p>
+          <p>De vanligaste fallgroparna:</p>
+          <ul>
+            <li>För lite tilluft till rummet där toaletten står</li>
+            <li>För långa horisontella sträckor eller fel typ av böjar i skorstenen</li>
+            <li>Skorsten som inte avslutas tillräckligt högt över taket</li>
+            <li>Andra fläktar i samma rum som stör luftbalansen</li>
+          </ul>
+          <p>
+            Garantin täcker inte fel som beror på felinstallation, så det är värt att lägga lite extra
+            krut här. Är du händig och följer manualen ordentligt går det utmärkt att installera själv.
+            Vill du ha en kontroll av ventilation och skorsten innan du drar igång hjälper vi gärna
+            till med det.
+          </p>
+
+          <h2 id="forebyggande-underhall">De rutiner som faktiskt håller den vid liv</h2>
+          <p>
+            En Cinderella är inte underhållsfri, men den är inte heller krånglig. De flesta dyra
+            reparationer går att undvika om man gör rätt saker med jämna mellanrum.
+          </p>
+
+          <h3>Töm askan en gång i veckan</h3>
+          <p>
+            Töm askan en gång i veckan, oavsett om du använt toaletten mycket eller lite. Vänta inte
+            på att tömningslarmet ska komma. Och dra aldrig ur strömsladden under tömningen, då
+            nollställs inte räknaren och toaletten tror fortfarande att asklådan är full.
+          </p>
+
+          <h3>Skölj katalysatorn en gång om året</h3>
+          <p>
+            Det här är den enskilt viktigaste underhållsåtgärden. En gång per år, eller efter ungefär
+            500 påsar, ska katalysatorn sköljas med minst <strong>15 liter hett vatten</strong>.
+            Vattnet löser upp urinkristaller som annars sätter igen katalysatorn och börjar lukta.
+            Första gången låter det omständligt, men när du gjort det en gång tar det bara några
+            minuter.
+          </p>
+
+          <div class="note">
+            <h3>Litet tips som gör stor skillnad</h3>
+            <p>
+              Lägg alltid lite toapapper i botten av påsen innan användning. Det dämpar stänk som
+              annars fräter på temperatursensorn över tid. Och kör en förbränningscykel per påse. Att
+              samla flera kiss innan man trycker på knappen är vänligt menat mot elräkningen, men det
+              sliter rejält på toaletten.
+            </p>
+          </div>
+
+          <h2 id="modellerna-i-korthet">Modellerna i korthet</h2>
+          <p>
+            Cinderella har flera modeller och valet beror lite på dina förutsättningar. Har du el i
+            stugan står du mellan Comfort, Classic och Premium. Saknas elnät finns gasolmodellen
+            Freedom.
+          </p>
+          <div class="boxes">
+            <div class="box">
+              <h3>Comfort (el)</h3>
+              <ul>
+                <li>Slutet system, tar luft utifrån</li>
+                <li>Mindre känslig vid installation</li>
+                <li>Driftsäker och beprövad</li>
+                <li>Lägre reservdelskostnader</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>Classic (el)</h3>
+              <ul>
+                <li>Öppet system, tar luft från rummet</li>
+                <li>Kräver dedikerad ventilation</li>
+                <li>Enklare installation i vissa lägen</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>Premium (el)</h3>
+              <ul>
+                <li>Soft close på locket</li>
+                <li>Tydlig display för val och service</li>
+                <li>Teflonbelagd skål så engångspåsen inte fastnar</li>
+                <li>Snyggare och mer premiumkänsla</li>
+              </ul>
+            </div>
+            <div class="box">
+              <h3>Freedom (gasol)</h3>
+              <ul>
+                <li>Oberoende av elnät</li>
+                <li>Passar off-grid, husbil och båt</li>
+                <li>Drivs på propan med 30 mbar regulator</li>
+                <li>Service varje eller vartannat år</li>
+              </ul>
+            </div>
+          </div>
+          <p>
+            För en vanlig stuga med el rekommenderar vi oftast Comfort. Den är robust, lätt att
+            felsöka och har lägst ägandekostnad i längden om man räknar in både reservdelar och
+            service, inte bara inköpspriset.
+          </p>
+
+          <h2 id="tillbehor">Tillbehör värda att titta på</h2>
+          <p>
+            Några av tillbehören är lätta att förbise men gör stor skillnad i vardagen. Förbrukning
+            som papperspåsar finns i vår <a href="/pages/reservdelar.html">webbutik</a> och hämtas på
+            Degerholmens brygga.
+          </p>
+          <ul>
+            <li><strong>Cinderella Urinal.</strong> Avlastar förbränningstoaletten kraftigt, minskar
+              antalet cykler och drar ner el- eller gasolförbrukningen. Klokt val för familjer.</li>
+            <li><strong>Extra askinsats.</strong> Med en extra insats kan du byta till en ren medan
+              den andra svalnar eller diskas. Billigt och gör vardagen smidigare.</li>
+            <li><strong>Värmesits i frigolit.</strong> Litet tillbehör som höjer komforten rejält
+              under kalla månader. Tacksamt en frostig morgon.</li>
+            <li><strong>Biobox för gråvatten.</strong> För dig som också vill ta hand om bad-, disk-
+              och tvättvattnet. Kräver tillstånd från kommunen, men då har du löst både toalett och
+              gråvatten.</li>
+          </ul>
+
+          <h2 id="service-nar-och-hur-ofta">Service: när och hur ofta?</h2>
+          <p>
+            Med rätt skötsel hemma räcker det långt. Men vissa saker behöver göras av en
+            servicetekniker. Vår grova rekommendation:
+          </p>
+          <ul>
+            <li><strong>El-modeller.</strong> Katalysatorsköljningen kan du sköta själv en gång om
+              året. Vill du hellre slippa, eller passa på att få toaletten översedd samtidigt, fixar
+              vi det åt dig. Då passar vi också på att kolla tempsensor, microbrytare, ventilation
+              och skorsten.</li>
+            <li><strong>Freedom (gasol).</strong> Service varje eller vartannat år, ungefär som en
+              bilservice. Tändstift, tändkabel och brännare byts som en enhet för att slippa backjobb.</li>
+            <li><strong>Akut service.</strong> Boka när du ser felkoder, känner ovanlig lukt, hör
+              oljud eller om något inte fungerar som det ska.</li>
+          </ul>
+
+          <h2 id="varfor-auktoriserad-service">Varför certifierad service?</h2>
+          <p>
+            En förbränningstoalett är på pappret en relativt enkel maskin, men det är ändå en
+            värmegenererande apparat med el eller gasol, ventilation och elektronik. Att låta en
+            certifierad servicetekniker göra jobbet ger några konkreta fördelar:
+          </p>
+          <ul>
+            <li>Garanti och reservdelsgaranti gäller</li>
+            <li>Originaldelar med ettårsgaranti på det vi monterar</li>
+            <li>Tillgång till support och teknisk dokumentation från tillverkaren</li>
+            <li>Mätinstrument och rutiner för att hitta även lurigare fel</li>
+            <li>Erfarenhet av vad som brukar gå sönder och vad som behöver bytas</li>
+          </ul>
+
+          <figure class="photo">
+            <div class="photo__frame">
+              <img src="/images/cinderella-felsokning.jpg" alt="Händer med skruvmejsel felsöker kablage inne i en Cinderella med höljet avtaget" width="1600" height="1200" loading="lazy" onerror="this.remove()">
+            </div>
+            <figcaption><strong>Felsökning på plats.</strong> Höljet av och kablaget genomgånget, kontakt för kontakt.</figcaption>
+          </figure>
+
+          <div class="summary">
+            <h2 id="sammanfattning">Sammanfattning</h2>
+            <p>
+              En Cinderella är en smidig lösning för stugor och platser utan VA, men den vill bli
+              skött. Det viktigaste är att installationen blir rätt från start, att askan töms en
+              gång i veckan, och att katalysatorn sköljs med 15 liter hett vatten en gång om året.
+            </p>
+            <p>
+              Gör du det håller toaletten i många år. När det väl är dags för service, felsökning
+              eller reservdelsbyte finns vi i Nynäshamn som återförsäljare och certifierade
+              servicetekniker, med originaldelar och rutiner direkt från tillverkaren.
+            </p>
+            <p>
+              Behöver du även kontrollera boj, brygga eller förankring vid stugan? Läs vår guide om
+              <a href="/artiklar/valj-ratt-material-bojar-bryggor/">materialval för bojar och bryggor</a>.
+            </p>
+          </div>
+
+          <div class="cta-strip">
+            <h2>Funderar du på en Cinderella, eller behöver service?</h2>
+            <p>Vi är återförsäljare och certifierad servicetekniker i Nynäshamns skärgård och kommer ut till stugan eller ön. Skicka gärna en bild på toaletten, så vet vi vad vi ska ta med.</p>
+            <div class="cta-strip__actions">
+              <a class="btn btn--rust" href="https://wa.me/46852513315" target="_blank" rel="noopener">Skriv på WhatsApp</a>
+              <a class="text-link" href="tel:+46852513315">eller ring 08-525 133 15</a>
+            </div>
+          </div>
+
+          <section aria-labelledby="faq">
+            <h2 id="faq">Vanliga frågor</h2>
+            <dl class="qa">
+              <div>
+                <dt>Hur ofta ska jag tömma askan på min Cinderella?</dt>
+                <dd>Töm askan en gång i veckan, även om du använt toaletten lite. Vänta inte på tömningslarmet. Och dra aldrig ur strömsladden under tömningen, för då nollställs inte räknaren.</dd>
+              </div>
+              <div>
+                <dt>Måste katalysatorn sköljas och hur ofta?</dt>
+                <dd>Ja, en gång om året (eller efter cirka 500 påsar). Skölj med minst 15 liter hett vatten. Det löser upp urinkristaller och är den enskilt viktigaste åtgärden för att slippa lukt och driftstörningar.</dd>
+              </div>
+              <div>
+                <dt>Vad är skillnaden mellan Comfort, Classic och Premium?</dt>
+                <dd>Comfort är ett slutet system som tar förbränningsluften utifrån och är mindre installationskänslig. Classic är ett öppet system som tar luft från rummet och kräver dedikerad ventilation. Premium är Comforts snyggare storasyster med soft close på locket, tydlig display för val och service, och teflonbelagd skål så engångspåsen inte fastnar.</dd>
+              </div>
+              <div>
+                <dt>Behöver en förbränningstoalett vatten eller avlopp?</dt>
+                <dd>Nej. Cinderella behöver bara el (eller gasol om du har Freedom) och en skorsten ut. Slutprodukten är steril aska, ungefär en kopp per person och månad.</dd>
+              </div>
+              <div>
+                <dt>Hur ofta behöver en Cinderella service?</dt>
+                <dd>El-modeller klarar sig långt på regelbunden hemmaskötsel, men en årlig översyn med katalysatorsköljning är en bra rutin. Freedom (gasol) bör servas varje eller vartannat år, ungefär som en bil.</dd>
+              </div>
+              <div>
+                <dt>Luktar det från en Cinderella förbränningstoalett?</dt>
+                <dd>Vid rätt installation och underhåll är lukten minimal. Dålig lukt är nästan alltid ett tecken på att katalysatorn behöver sköljas, att asklådan inte töms i tid eller att det är något fel på ventilationen.</dd>
+              </div>
+              <div>
+                <dt>Varför är installationen så viktig?</dt>
+                <dd>Cirka 90 procent av alla driftstörningar beror på felaktig installation, oftast ventilation. Garantin täcker inte fel som uppstår av felinstallation, så det lönar sig att följa manualen ordentligt eller låta en certifierad servicepartner installera.</dd>
+              </div>
+              <div>
+                <dt>Vilken modell passar bäst för stugan?</dt>
+                <dd>För de flesta stugor med el rekommenderar vi Comfort. Den är driftsäker, har lägre reservdelskostnad och är tåligare för enklare installationer. För platser utan elnät finns gasolmodellen Freedom. Vi hjälper gärna till med valet utifrån just ditt läge.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <div class="author">
+            <p class="kicker">Skriven av</p>
+            <p class="author__name">Christian Lizell</p>
+            <p>
+              Christian är en av svågrarna bakom Svågrarna AB och har behörighet som Fartygsbefäl
+              Klass 8, precis som svågern Niklas Andersson. Båda är certifierade servicetekniker och återförsäljare
+              för Cinderella i Nynäshamns skärgård.
+            </p>
+          </div>
         </div>
       </div>
-
     </article>
   </main>
 
-  <!-- Bottom spacer -->
-  <div style="background:var(--sand);padding-bottom:3rem;" aria-hidden="true"></div>
-
-  <!-- Footer -->
+  <div class="horizon" aria-hidden="true">
+    <div class="wrap"><img src="/assets/brand/svagrarna-huvudlogga-rostorange-ljus.svg" alt="" width="1160" height="234"></div>
+  </div>
   <footer class="site-footer">
-    <div class="footer-inner">
-      <img src="/sv%C3%A5grarna.svg" alt="Svågrarna AB" class="footer-logo">
-      <div class="footer-info">
-        Svågrarna AB &middot; Org.nr 559579-8058<br>
-        Degerholmens brygga, 149 92 Nynäshamn<br>
-        <a href="https://wa.me/46852513315" class="wa-link" target="_blank" rel="noopener">WhatsApp</a> &middot;
-        <a href="mailto:info@svagrarna.se">info@svagrarna.se</a> &middot;
-        <a href="tel:+46852513315" class="phone-link phone-display-inline">08-525 133 15</a>
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__company">
+          <p class="site-footer__devis">Rätt gjort · Där du är</p>
+          <address><strong>Svågrarna AB</strong><br>Degerholmens brygga<br>149 92 Nynäshamn<br>Org.nr 559579-8058</address>
+          <p class="site-footer__hint">Ring innan du kommer förbi.</p>
+        </div>
+        <nav aria-labelledby="sidfot-tjanster">
+          <h2 id="sidfot-tjanster">Tjänster</h2>
+          <ul>
+            <li><a href="/#cinderella">Cinderella förbränningstoaletter</a></li>
+            <li><a href="/#dyk">Dykuppdrag</a></li>
+            <li><a href="/#bryggor">Bryggor &amp; bojar</a></li>
+            <li><a href="/#fler-tjanster">Båt, pråm &amp; kapten</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="sidfot-guider">
+          <h2 id="sidfot-guider">Guider &amp; butik</h2>
+          <ul>
+            <li><a href="/pages/reservdelar.html">Tillbehör till Cinderella</a></li>
+            <li><a href="/artiklar/cinderella-skotsel-och-service/" aria-current="page">Skötsel av Cinderella</a></li>
+            <li><a href="/artiklar/valj-ratt-material-bojar-bryggor/">Material för bojar &amp; bryggor</a></li>
+            <li><a href="/#faq">Vanliga frågor</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Kontakt</h2>
+          <ul>
+            <li><a href="https://wa.me/46852513315" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="tel:+46852513315">08-525 133 15</a></li>
+            <li><a href="mailto:info@svagrarna.se">info@svagrarna.se</a></li>
+            <li><a href="/#om-oss">Om oss</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <span>© Svågrarna AB · svagrarna.se</span>
       </div>
     </div>
   </footer>
