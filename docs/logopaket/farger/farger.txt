@@ -1,0 +1,81 @@
+SVÅGRARNA AB — FÄRGPALETT (v1.0 · december 2026)
+================================================
+
+BASFÄRGER
+---------
+Marin (huvudfärg)
+  HEX:     #1A2634
+  RGB:     26 38 52
+  CMYK:    85 68 48 56
+  Pantone: Pantone 5395 C
+  RAL:     RAL 5011 Stålblå
+  Folie:   Oracal 951-518
+
+Rostorange (huvudaccent / standard för Å)
+  HEX:     #D4621A
+  RGB:     212 98 26
+  CMYK:    11 71 99 2
+  Pantone: Pantone 159 C
+  RAL:     RAL 2001 / 2004
+  Folie:   Oracal 951-034
+
+Sand (varm ljus botten)
+  HEX:     #F4F0EB
+  RGB:     244 240 235
+  CMYK:    4 5 7 0
+  Pantone: Warm Gray 1 C
+  RAL:     RAL 9001 Krämvit
+  Folie:   Oracal 951-023
+
+Skiffer (stödfärg)
+  HEX:     #5A7186
+  RGB:     90 113 134
+  CMYK:    67 45 31 11
+  Pantone: Pantone 7544 C
+  RAL:     RAL 7031 Blågrå
+  Folie:   Oracal 951-076
+
+Vit
+  HEX:     #FFFFFF
+  RGB:     255 255 255
+  CMYK:    0 0 0 0
+  Pantone: Papperets vita
+  RAL:     RAL 9003 Signalvit
+  Folie:   Oracal 951-010
+
+
+VALFRIA ACCENTFÄRGER FÖR Å-MÄRKET
+---------------------------------
+(Använd bara EN accentfärg per plagg, trycksak eller inlägg.)
+
+Sjöblå (dyk, vatten & båt)
+  HEX:     #3485B3
+  RGB:     52 133 179
+  CMYK:    78 33 11 0
+  Pantone: Pantone 7689 C
+  RAL:     RAL 5012 Ljusblå
+  Folie:   Oracal 951-053
+
+Tallgrön (stuga, ö & sandfärgade plagg)
+  HEX:     #458565
+  RGB:     69 133 101
+  CMYK:    73 25 65 9
+  Pantone: Pantone 7725 C
+  RAL:     RAL 6026 Opalgrön
+  Folie:   Oracal 951-619
+
+Mässing (klassisk marin detalj på mörk marin)
+  HEX:     #C9922B
+  RGB:     201 146 43
+  CMYK:    19 43 94 5
+  Pantone: Pantone 7557 C
+  RAL:     RAL 1024 Ockragul
+  Folie:   Oracal 951-091
+
+Skiffer (nedtonad ton-i-ton-accent)
+  HEX:     #6E8498
+  RGB:     110 132 152
+  CMYK:    59 38 25 6
+  Pantone: Pantone 5425 C
+  RAL:     RAL 7031 Blågrå
+  Folie:   Oracal 951-076

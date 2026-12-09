@@ -1,0 +1,39 @@
+SVÅGRARNA AB — LOGOPAKET & GRAFISK MANUAL (v1.0 · december 2026)
+================================================================
+
+Huvudlogga:  SVÅGRARNA med inbyggt 4B-Å
+Lilla ikon:  Ensamma 4B-Å (keps, bröstbrodyr, favicon, profilbild)
+Devis:       Rätt gjort. Där du är.
+Löfte:       Vi svarar. Vi kommer ut. Vi gör det rätt.
+Horisont:    Valfritt grafiskt manér (båt, sidfot, kampanj) — aldrig ensam logga.
+
+Börja gärna med att öppna Svagrarna-grafisk-manual.pdf (18 sidor).
+
+SNABBGUIDE — VILKEN FIL TILL VEM?
+---------------------------------
+1. Tryckeri / skylt / dekal- och foliefirma:
+   Skicka .svg-filerna (100 % rena slutna vektorbanor i huvudlogga/, ikon-4b-a/,
+   staende/ och horisont-maner/) samt Svagrarna-grafisk-manual.pdf för färgkoder
+   (Pantone, RAL och Oracal 951).
+
+2. Brodyrfirma (arbetskläder & kepsar):
+   - Bröst & keps: ikon-4b-a/standard/svagrarna-ikon-vit-rostorange.svg (eller
+     valfri accent under ikon-4b-a/accenter/). Minsta storlek i brodyr: 24 mm.
+   - Rygg / bred bröstlogga: huvudlogga/ eller med-devis/ (minst 85 mm i brodyr).
+   Ingen förenklad reservlogga behövs — alla former tål riktig brodyrtråd.
+
+3. Webb (svagrarna.se):
+   - Header:  huvudlogga/rostorange/svagrarna-huvudlogga-rostorange-mork.svg
+   - Favicon: digitalt/favicon.svg, digitalt/favicon-32.png, digitalt/apple-touch-icon.png
+   - Delning: digitalt/og-image-1200x630.png
+   - Sidfot:  horisont-maner/svagrarna-horisont-footer-vattenmarke.svg (valfritt)
+
+4. E-post, Word, offerter & sociala medier:
+   - Dokument: valfri .png i huvudlogga/ eller med-devis/ (genomskinlig bakgrund)
+   - Instagram / Facebook / WhatsApp / Google: digitalt/profilbild-1024.png
+
+TYPSNITT (Google Fonts, fria under OFL)
+---------------------------------------
+- Brödtext, etiketter & dokument: DM Sans (Regular 400, Medium 500, Bold 700)
+- Utvalda huvudrubriker:          Instrument Serif (Regular & Italic)
+- Systemfallback (Word/Outlook):  Arial & Georgia

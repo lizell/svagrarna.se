@@ -1,0 +1,19 @@
+/* Svågrarna AB — Färgpalett (v1.0 · december 2026) */
+:root {
+  /* Basfärger */
+  --sv-marin: #1A2634;
+  --sv-marin-mid: #243545;
+  --sv-rostorange: #D4621A;
+  --sv-sand: #F4F0EB;
+  --sv-sand-dark: #E6E0D6;
+  --sv-skiffer: #5A7186;
+  --sv-skiffer-ljus: #8DA4B8;
+  --sv-vit: #FFFFFF;
+
+  /* Valfria accentfärger för Å-märket */
+  --sv-accent-rostorange: #D4621A; /* Standard */
+  --sv-accent-sjobla: #3485B3;
+  --sv-accent-tallgron: #458565;
+  --sv-accent-massing: #C9922B;
+  --sv-accent-skiffer: #6E8498;
+}
